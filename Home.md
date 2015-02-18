@@ -20,6 +20,8 @@ storage per day: ~90kb if sample is taken every second its 1MB every 11 days, so
 
 ## Device Setup
 In initial device setup user will only set desired temperature for "sink" mode.
+Possible settings will use fuzzy values such as: mountain stream cold, cold, lukewarm, warm, hot, boiling.
+
 Other optional setup would include: wifi setup, automatic updates, on-line/external control panel activation.
 
 ## Calibration
