@@ -3,10 +3,15 @@
 ## Data collection
 We will collect data tuples containing following data:
 timestamp (4 bytes), use (tinyint 1 byte), temperature (small int 2 bytes to allow for decimal data)
+
 use - determines whether warm water was used since last sample
+
 full row size: 7 bytes
+
 sample frequency: TBD
+
 samples per MB: (approx) 100k
+
 storage per day: ~90kb if sample is taken every second its 1MB every 11 days, so 24MB per year
 
 ## Additional Data
