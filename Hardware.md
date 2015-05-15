@@ -1,4 +1,5 @@
 # Updates
-# Electronics version
+# Design
+# Electronics
 # Schematic 
 # PCB
