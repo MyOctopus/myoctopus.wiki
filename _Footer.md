@@ -1,2 +1,2 @@
 
-Please visit us on [myoctopus.io](http://www.myoctopus.io) and keep informed on [our  blog](http://blog.myoctopus.io/)
+Please visit us on [myoctopus.io](http://www.myoctopus.io) and keep up to date with news on [our  blog](http://blog.myoctopus.io/)
