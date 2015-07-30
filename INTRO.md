@@ -1,6 +1,7 @@
 ***  
+<img src="http://4.bp.blogspot.com/-7fqLH4KRemk/VaDQPEalsoI/AAAAAAAAAIw/6yRAhHkeEkw/s1600/myOctupus002-08logoonly.png">
 
-# **MYOCTOPUS**
+#                 **MYOCTOPUS**
 
 ***
 
@@ -40,7 +41,8 @@ With *MyOctopus*, you can create a system that, instead of being a solution to a
 Another analogy might be a **smartphone** - they are so much more than just a phone. If needs be they can be fitness trackers, navigation devices, entertainment centres, personal music players, virtual assistants and so much more. *MyOctopus* brings the same smartness to your home as a smartphone did to your Nokia 3310.  
   
 
-***  
+*** 
+ 
 
 
 
