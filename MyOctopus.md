@@ -8,7 +8,9 @@
 ---  
 
 
-####Is it a Smart Home? Is it a Cloud? Is it a Super Computer? It’s more than that!
+####Is it a Smart Home? Is it a Cloud? Is it a Super Computer? It’s more than that!  
+  
+---
 
 _My Octopus_ is an open Smart Home Platform that will not only allow your house to be intelligent but also will provide an application platform hosted right in your home, in your light switches and sensors. Potential applications and uses are only limited by the imagination of the community of software developers – not really a limitation is it?  
  
@@ -22,7 +24,7 @@ On the other hand it can also become your computing platform, using spare CPU ti
   
 
 
-[[MyOctopus Smart Home platform  -  Image on way]] 
+MyOctopus Smart Home platform  -  Image on way  
 
 ---  
 
