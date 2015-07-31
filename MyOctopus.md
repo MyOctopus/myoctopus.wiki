@@ -22,7 +22,7 @@ On the other hand it can also become your computing platform, using spare CPU ti
   
 
 
-MyOctopus Smart Home platform  -  IMAGE WILL BE INSERTED  
+[[MyOctopus Smart Home platform  -  Image on way]] 
 
 ---  
 
