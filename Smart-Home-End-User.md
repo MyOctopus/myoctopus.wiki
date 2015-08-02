@@ -26,4 +26,3 @@ smart, but it is nonetheless a switch. If you use a MyOctopus switch, you can ma
   
 
 ***
-  
