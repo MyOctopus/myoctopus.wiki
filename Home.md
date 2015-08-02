@@ -27,7 +27,7 @@ ___
 I'll get to the origin of it later on, for now I'll try to answer the question "what is it"?  
  
 Well - some might say it's a light switch, other would say it's an application platform, and I'm sure there will be some that would call it a computing grid, private cloud, home AI, brain and maybe even something else.
-Technically speaking, it is a wall mounted device packed with multitude of sensors, multiple CPU cores, switches, wifi, bluetooth, NFC, touchpad and few other bits that I will keep to myself for now - not to overwhelm the weakhearted ones. But fear not, there are no secrets here and all technical specs will be revealed as we progress with the development.
+Technically speaking, it is a wall mounted device packed with multitude of sensors, multiple CPU cores, switches, WiFi, Bluetooth, NFC, touchpad and few other bits that I will keep to myself for now - not to overwhelm the weakhearted ones!  But fear not, there are no secrets here and all technical specs will be revealed as we progress with the development.
 
 ***
 
@@ -53,4 +53,7 @@ Another analogy might be a **smartphone** - they are so much more than just a ph
 
 
 `* Lower level bunk-beds might also be upgradable, we're still discussing that matter ;-)
+
+
+######[More about MyOctopus](https://github.com/wawrow/myoctopus/wiki/More-about-MyOctopus)
 
