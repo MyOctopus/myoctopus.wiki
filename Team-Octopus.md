@@ -31,8 +31,9 @@ with the digital world of the web.  As his alter ego he designs data warehouses 
 ##Current project state:  
 
 We’re working through it. We’ve created the first operational high amperage switch and bundled it with some 
-sensors. We’re now testing and rotating various sensors, converting signals and trying to get most of what’s 
-possible from Edison. In the meantime. the first cut of an UI work and back-end design is ongoing.  
+sensors.  We’re now testing and rotating various sensors, converting signals and trying to get most of what’s 
+possible from Edison.  In the meantime. the first cut of an UI work and back-end design is ongoing.  
+  
   
 
 ---  
