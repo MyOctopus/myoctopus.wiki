@@ -2,12 +2,11 @@
 ***
 
 
-##Developers / Technical Notes 
+####Developer / Technical Notes 
 
 <img src="http://4.bp.blogspot.com/-7fqLH4KRemk/VaDQPEalsoI/AAAAAAAAAIw/6yRAhHkeEkw/s1600/myOctupus002-08logoonly.png">  
 
 ---  
-  
  
   
 ###Hardware:  
@@ -18,7 +17,7 @@ on any other hardware that is capable of such – and I’d guess anything with 
 able to run it.  
   
 
-####*With each MyOctopus device the following components will be available:*  
+#####*With each MyOctopus device the following components will be available:*  
 
 *  On/Off switch
 *  Dimmer switch (for light and servo control)
@@ -32,9 +31,9 @@ able to run it.
 *  2 Microphones (L/R)
 *  Directional Motion Detection (based on data from Light and IR Sensors)  
   
+  
 
-In addition to the above, add-on extensions will be available that can be attached to the switch through an 
-expansion port – such as a temperature sensor tape for immersion tanks (adhesive tape that is 
+In addition to the above, **add-on hardware extensions** will be available that can be attached to the switch through an expansion port – such as a temperature sensor tape for immersion tanks (adhesive tape that is 
 attached to the tank) or temperature/humidity/barometer/light sensors that can be put outside to 
 read external weather conditions.  
   
