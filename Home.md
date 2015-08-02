@@ -55,5 +55,5 @@ Another analogy might be a **smartphone** - they are so much more than just a ph
 `* Lower level bunk-beds might also be upgradable, we're still discussing that matter ;-)
 
 
-######[More about MyOctopus](https://github.com/wawrow/myoctopus/wiki/More-about-MyOctopus)
+######[*More about MyOctopus*](https://github.com/wawrow/myoctopus/wiki/More-about-MyOctopus)
 
