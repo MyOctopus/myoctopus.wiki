@@ -11,9 +11,11 @@
   
 
 ---  
-###HOW TO
--   Where to start  
-  
+###Getting Started
+-   Installation
+-   Mobile App
+-   Configuring your Octopus
+-   Sensors  
 
 ---  
 ###DEVELOPMENT  
