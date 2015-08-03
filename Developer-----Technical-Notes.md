@@ -10,26 +10,26 @@
  
   
 ###Hardware:  
-
-  *Each device in the system is a fully fledged Linux OS running on an Intel Edison platform.  But, given 
+  
+  Each device in the system is a fully fledged Linux OS running on an Intel Edison platform.  But, given 
   the open nature of the project, we do not plan to prevent developers from running the node software 
   on any other hardware that is capable of such – and I’d guess anything with Python support will be 
   able to run it.  
   
 
-#####*With each MyOctopus device the following components will be available:*  
+####With each *MyOctopus* device the following components will be available:
 
-  *  On/Off switch
-  *  Dimmer switch (for light and servo control)
-  *  4 IR Surface temperature sensors
-  *  4 Light Sensors
-  *  Ambient temperature sensors
-  *  Humidity Sensors
-  *  Barometer
-  *  Accelerometer
-  *  Air Quality sensor (including Smoke and CO sensor)
-  *  2 Microphones (L/R)
-  *  Directional Motion Detection (based on data from Light and IR Sensors)  
+    *  On/Off switch  
+    *  Dimmer switch (for light and servo control)  
+    *  4 IR Surface temperature sensors  
+    *  4 Light Sensors  
+    *  Ambient temperature sensors  
+    *  Humidity Sensors  
+    *  Barometer  
+    *  Accelerometer  
+    *  Air Quality sensor (including Smoke and CO sensor)  
+    *  2 Microphones (L/R)  
+    *  Directional Motion Detection (based on data from Light and IR Sensors)  
   
   
 
