@@ -22,9 +22,9 @@ _My Octopus_ can become what you want it to be, from a simple mobile controlled 
 
 On the other hand it can also become your computing platform, using spare CPU time to search for alien radio signals, host your website, speed up video encoding, mine crypto-currency, or become your NAS server that will keep your files nicely replicated across your home infrastructure, so even in the case of multiple hardware failures they will stay available.  All of this is accomplished thanks to this unique architecture, which has never been applied in a smart home solution before now.  
   
-
-
-MyOctopus Smart Home platform  -  Image on way  
+  
+![](http://i.imgur.com/im19f7z.png)  
+  
 
 ---  
 
