@@ -3,6 +3,7 @@
 ---
 ###ABOUT
 ---  
+-   [Intro](https://github.com/wawrow/myoctopus/wiki/Intro)
 -   [About MyOctopus](https://github.com/wawrow/myoctopus/wiki/More-about-MyOctopus)  
 -   [Smart Home](https://github.com/wawrow/myoctopus/wiki/Smart-Home-End-User)  
 -   [Sample Applications](https://github.com/wawrow/myoctopus/wiki/Sample-Applications)  
