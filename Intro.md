@@ -8,17 +8,6 @@ ___
 
 ***
 
-######  *Do you like your house? Does your house like you?*
-  
-
-Can it feel? Can it express emotions?  
-
-*MyOctopus* will change your house into a smart living being  
-that will be your friend, learn and evolve with you.  
-
-
-***
-
 ####  What is *MyOctopus?* 
 ___
 
