@@ -10,7 +10,7 @@
   
 
 ---  
-###HOW_TO
+###HOW TO
 -   Where to start
 -   
 
