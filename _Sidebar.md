@@ -2,4 +2,22 @@
 ##MyOctopus  
 ---
 ###ABOUT
----
+---  
+-   [About MyOctopus](https://github.com/wawrow/myoctopus/wiki/More-about-MyOctopus)  
+-   [Smart Home](https://github.com/wawrow/myoctopus/wiki/Smart-Home-End-User)  
+-   [Sample Applications](https://github.com/wawrow/myoctopus/wiki/Sample-Applications)  
+-   [Team Octopus](https://github.com/wawrow/myoctopus/wiki/Team-Octopus)  
+---  
+###HOW_TO
+-   Where to start
+-   
+
+---  
+###DEVELOPMENT  
+---  
+-   [Developer / Technical Notes](https://github.com/wawrow/myoctopus/wiki/Developer-----Technical-Notes)  
+-   [Hardware](https://github.com/wawrow/myoctopus/wiki/Hardware)  
+
+
+
+
