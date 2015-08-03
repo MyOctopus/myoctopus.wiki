@@ -65,6 +65,13 @@ stored through the API.
 -  Processes will neither know or care which node they run on and all communication will be done 
 through the API.  
   
+---  
+  
+###HIGH LEVEL PLATFORM OVERVIEW  
+  
+![](http://i.imgur.com/7PuAKEQ.png)  
+  
 ---
+
   
 
