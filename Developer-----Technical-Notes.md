@@ -2,7 +2,7 @@
 ***
 
 
-####Developer / Technical Notes 
+##Developer / Technical Notes 
 
 <img src="http://4.bp.blogspot.com/-7fqLH4KRemk/VaDQPEalsoI/AAAAAAAAAIw/6yRAhHkeEkw/s1600/myOctupus002-08logoonly.png">  
 
@@ -11,30 +11,29 @@
   
 ###Hardware:  
 
-Each device in the system is a fully fledged Linux OS running on an Intel Edison platform.  But, given 
-the open nature of the project, we do not plan to prevent developers from running the node software 
-on any other hardware that is capable of such – and I’d guess anything with Python support will be 
-able to run it.  
+  *Each device in the system is a fully fledged Linux OS running on an Intel Edison platform.  But, given 
+  the open nature of the project, we do not plan to prevent developers from running the node software 
+  on any other hardware that is capable of such – and I’d guess anything with Python support will be 
+  able to run it.  
   
 
 #####*With each MyOctopus device the following components will be available:*  
 
-*  On/Off switch
-*  Dimmer switch (for light and servo control)
-*  4 IR Surface temperature sensors
-*  4 Light Sensors
-*  Ambient temperature sensors
-*  Humidity Sensors
-*  Barometer
-*  Accelerometer
-*  Air Quality sensor (including Smoke and CO sensor)
-*  2 Microphones (L/R)
-*  Directional Motion Detection (based on data from Light and IR Sensors)  
+  *  On/Off switch
+  *  Dimmer switch (for light and servo control)
+  *  4 IR Surface temperature sensors
+  *  4 Light Sensors
+  *  Ambient temperature sensors
+  *  Humidity Sensors
+  *  Barometer
+  *  Accelerometer
+  *  Air Quality sensor (including Smoke and CO sensor)
+  *  2 Microphones (L/R)
+  *  Directional Motion Detection (based on data from Light and IR Sensors)  
   
   
 
-In addition to the above, **add-on hardware extensions** will be available that can be attached to the switch through an expansion port – such as a temperature sensor tape for immersion tanks (adhesive tape that is 
-attached to the tank) or temperature/humidity/barometer/light sensors that can be put outside to 
+In addition to the above, **add-on hardware extensions** will be available that can be attached to the switch through an expansion port – such as a temperature sensor tape for immersion tanks (adhesive tape that is attached to the tank) or temperature/humidity/barometer/light sensors that can be put outside to 
 read external weather conditions.  
   
 ---  
@@ -45,7 +44,18 @@ read external weather conditions.
 Applications can be developed in a language of your choice – initially we will support Python and JavaScript, 
 but I can see no reason why we wouldn’t add support further down the line for Java, .NET, PHP or any other languages – whatever you can get to run on Edison.  
   
+---  
+  
+###High Level Platform Overview  
+ 
+  
+![](http://i.imgur.com/pjcOEA0.png)  
+  
+  
+  
 ---
+  
+
   
 ###A few main points on the implementation below:  
   
@@ -67,11 +77,6 @@ through the API.
   
 ---  
   
-###HIGH LEVEL PLATFORM OVERVIEW  
-  
-![](http://i.imgur.com/7PuAKEQ.png)  
-  
----
 
   
 
