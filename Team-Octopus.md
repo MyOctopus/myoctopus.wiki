@@ -25,7 +25,9 @@ he use his lightsabre-iron and force forged solder in the low voltage lands.
  — With the calmness of a Tibetan monk, he puts together lines of JavaScript code that connect users 
 with the digital world of the web.  As his alter ego he designs data warehouses proving that there is no Big Data big enough.  
   
-###Mihai [@mihaipaun](https://github.com/mihaipaun)
+###Mihai [@mihaipaun](https://github.com/mihaipaun)  
+  
+###Peterp 
   
 ***  
   
