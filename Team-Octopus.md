@@ -32,7 +32,7 @@ with the digital world of the web.  As his alter ego he designs data warehouses 
 ***  
   
 
-##Current project state:  
+###Current project status:  
 
 We’re working through it. We’ve created the first operational high amperage switch and bundled it with some 
 sensors.  We’re now testing and rotating various sensors, converting signals and trying to get most of what’s 
