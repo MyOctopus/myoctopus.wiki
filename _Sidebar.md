@@ -1,7 +1,7 @@
 ***
 ###MyOctopus  
 ---
-#####ABOUT
+######ABOUT
 ---  
 -   [Intro](https://github.com/wawrow/myoctopus/wiki/Intro)
 -   [About MyOctopus](https://github.com/wawrow/myoctopus/wiki/More-about-MyOctopus)  
@@ -11,14 +11,14 @@
   
 
 ---  
-#####GETTING STARTED
+######GETTING STARTED
 -   Installation
 -   Mobile App
 -   Configuring your Octopus
 -   Sensors  
 
 ---  
-#####DEVELOPMENT  
+######DEVELOPMENT  
 ---  
 -   [Developer / Technical Notes](https://github.com/wawrow/myoctopus/wiki/Developer-----Technical-Notes)  
 -   [Hardware](https://github.com/wawrow/myoctopus/wiki/Hardware)  
