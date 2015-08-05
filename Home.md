@@ -19,7 +19,12 @@ Can it feel? Can it express emotions?
 *MyOctopus* will change your house into a smart living being  
 that will be your friend, learn and evolve with you.  
 
-###  CURRENT PROJECT STATUS:
+#####  CURRENT PROJECT STATUS:
+Petr is implimenting the Cordova system for sensors and Bluetooth; Sylwi is finalizing sensor boards and working on the 3D touchpad mainboard and Peterp is crafting the dashboard for the desktop GUI.  
+  
+######[Team Octopus](https://github.com/wawrow/myoctopus/wiki/Team-Octopus)
+
+
 
 
 
