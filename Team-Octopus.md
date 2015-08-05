@@ -36,8 +36,7 @@ with the digital world of the web.  As his alter ego he designs data warehouses 
 
 We’re working through it. We’ve created the first operational high amperage switch and bundled it with some 
 sensors.  We’re now testing and rotating various sensors, converting signals and trying to get most of what’s 
-possible from Edison.  In the meantime. the first cut of an UI work and back-end design is ongoing.  
-  
+possible from Edison.  In the meantime. the first cut of an UI work and back-end design is ongoing. Petr is implimenting the Cordova system for sensors and Bluetooth; Sylwi is finalizing sensor boards and working on the 3D touchpad mainboard and Peterp is crafting the dashboard for the desktop GUI.  
   
 
 ---  
