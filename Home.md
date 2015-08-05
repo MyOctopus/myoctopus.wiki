@@ -19,7 +19,7 @@ Can it feel? Can it express emotions?
 *MyOctopus* will change your house into a smart living being  
 that will be your friend, learn and evolve with you.  
 
-To get started:
+###  CURRENT PROJECT STATUS:
 
 
-######Please use the sidebar on the right to navigate this wiki  
+
