@@ -1,5 +1,8 @@
 ***
-##[MyOctopus Home](https://github.com/wawrow/myoctopus/wiki)  
+##MyOctopus  
+
+-   [Home](https://github.com/wawrow/myoctopus/wiki)  
+
 ---
 ######ABOUT
 ---  
