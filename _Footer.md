@@ -1,6 +1,9 @@
 ######Please use the sidebar on the right to navigate this wiki  
   
 [**HOME**](https://github.com/wawrow/myoctopus/wiki)  
+  
+**TO CONTRIBUTE:** All contributions welcome, but we are especially looking for input into the areas of electronics, pcb boards, digital to analog conversion, and AI algorithms.  So, if this is relevant to your interest, please email sylwi@myoctopus.io.  
+
 Please visit us on [myoctopus.io](http://www.myoctopus.io)  
 Keep up to date with news on [our  blog](http://blog.myoctopus.io/)  
 Follow us [on Twitter](https://twitter.com/MyOctopus_io)  
