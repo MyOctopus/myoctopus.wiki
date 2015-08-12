@@ -11,10 +11,7 @@
   
 ###Hardware:  
   
-  Each device in the system is a fully fledged Linux OS running on an Intel Edison platform.  But, given 
-  the open nature of the project, we do not plan to prevent developers from running the node software 
-  on any other hardware that is capable of such – and I’d guess anything with Python support will be 
-  able to run it.  
+  Each device in the system is a fully fledged Linux OS running on an Intel Edison platform, using the small dev breakout.  But, given the open nature of the project, we do not plan to prevent developers from running the node software on any other hardware that is capable of such – and I’d guess anything with Python support will be able to run it.  
   
 
 ####With each *MyOctopus* device the following components will be available:
@@ -33,8 +30,7 @@
   
   
 
-In addition to the above, **add-on hardware extensions** will be available that can be attached to the switch through an expansion port – such as a temperature sensor tape for immersion tanks (adhesive tape that is attached to the tank) or temperature/humidity/barometer/light sensors that can be put outside to 
-read external weather conditions.  
+In addition to the above, **add-on hardware extensions** will be available that can be attached to the switch through an expansion port – such as a temperature sensor tape for immersion tanks (adhesive tape that is attached to the tank) or temperature/humidity/barometer/light sensors that can be put outside to read external weather conditions.  
   
 ---  
   
@@ -55,11 +51,10 @@ but I can see no reason why we wouldn’t add support further down the line for 
   
 ---
   
-
   
 ###A few main points on the implementation below:  
   
-
+  
 -  Each device in the system will become a Node in the grid once configured with the current infrastructure 
 during the set-up.  
 
