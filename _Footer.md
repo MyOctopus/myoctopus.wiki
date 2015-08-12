@@ -3,14 +3,10 @@
 [**HOME**](https://github.com/wawrow/myoctopus/wiki)  
 **[Issue Tracker](https://github.com/wawrow/myoctopus/issues)**   
    
+   
+>**TO CONTRIBUTE:** All contributions welcome, but we are especially looking for input into the areas of **electronics**, **pcb boards**, **digital to analog conversion**, and **AI algorithms**.  So, if this is relevant to your interests, please email sylwi@myoctopus.io.  
   
-#####*Any questions or ideas?  Join us on [Slack](https://myoctopus.slack.com/)*   
-  
-```    
-**TO CONTRIBUTE:** All contributions welcome, but we are especially looking for input into the areas of electronics, pcb boards, digital to analog conversion, and AI algorithms.  So, if this is relevant to your interests, please email sylwi@myoctopus.io.
-```  
-
-
+ 
 Please visit us on [myoctopus.io](http://www.myoctopus.io)  
 Keep up to date with news on [our blog](http://blog.myoctopus.io/)  
 Follow us [on Twitter](https://twitter.com/MyOctopus_io)  
