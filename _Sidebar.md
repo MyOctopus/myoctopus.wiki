@@ -11,6 +11,8 @@
 -   [Smart Home](https://github.com/wawrow/myoctopus/wiki/Smart-Home-End-User)  
 -   [Sample Applications](https://github.com/wawrow/myoctopus/wiki/Sample-Applications)  
 -   [Team Octopus](https://github.com/wawrow/myoctopus/wiki/Team-Octopus)  
+-   [Current Project Status](https://github.com/wawrow/myoctopus/wiki/PROJECT-STATUS:)  
+  
   
 
 ---  
