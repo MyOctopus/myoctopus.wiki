@@ -27,7 +27,7 @@ with the digital world of the web.  As his alter ego he designs data warehouses 
   
 ###Mihai [@mihaipaun](https://github.com/mihaipaun)  
   
-###Peterp [@ppsoftv]
+###Peterp [@ppsoftv](https://github.com/ppsoftv) 
   
 ***  
   
