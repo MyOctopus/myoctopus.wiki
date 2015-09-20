@@ -16,13 +16,13 @@ ___
 I'll get to the origin of it later on, for now I'll try to answer the question "what is it"?  
  
 Well - some might say it's a light switch, other would say it's an application platform, and I'm sure there will be some that would call it a computing grid, private cloud, home AI, brain and maybe even something else.
-Technically speaking, it is a wall mounted device packed with multitude of sensors, multiple CPU cores, switches, WiFi, Bluetooth, NFC, touchpad and few other bits that I will keep to myself for now - not to overwhelm the weakhearted ones!  But fear not, there are no secrets here and all technical specs will be revealed as we progress with the development.
+Technically speaking, it is a wall mounted device packed with multitude of sensors, multiple CPU cores, switches, WiFi, Bluetooth, NFC, touchpad and some other features still in development.  But fear not, there are no secrets here and all technical specs will be revealed as we progress with the development.
 
 ***
 
 ######  *What it can do*?  
-
-Well - it can run apps.  Apps that can read environmental data from the sensors, apps that can perform AI simulations, apps that can utilize the power of parallel, decentralized computing, apps that can switch lights or other electrical devices, apps that can integrate with other devices and apps.  It will essentially allow you to run a "system upgrade" on your house (or apartment... or flat... or sub-rented room or half of it ...or the top of a bunk-bed`*`).  
+  
+  Well - it can run apps.  Apps that can access and parse stored or real-time environmental data from the [sensors](https://github.com/wawrow/myoctopus/wiki/Developer-----Technical-Notes#with-each-myoctopus-device-the-following-components-will-be-available), apps that can perform AI simulations, apps that can utilize the power of parallel, decentralized computing, apps that can switch lights or other electrical devices, apps that can integrate with other devices and apps.  It will essentially allow you to run a "system upgrade" on your house (or apartment... or flat... or sub-rented room or half of it ...or the top of a bunk-bed`*`).  
 
 > **We aim to create a development platform that will only be limited by the creativity and imagination of the developers**.
 
