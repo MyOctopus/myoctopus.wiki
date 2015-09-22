@@ -12,7 +12,7 @@ My Octopus is totally Open-Source, free to swim anywhere in the data / IoT ocean
 >To contribute to **software** or **apps**, please [fork](https://guides.github.com/activities/forking/) or [branch](https://guides.github.com/introduction/flow/).
 
 >If the **hardware** side of things is relevant to your interests, or you would like to contribute to hardware development please email joinus@myoctopus.io.  
->>We are also on **[hackster](https://www.hackster.io/myoctopus1)** - you can follow us and contribute here too.
+>>We are also on **[hackster.io](https://www.hackster.io/myoctopus1)** - you can follow us and contribute here too.
   
  
 Please visit us on [myoctopus.io](http://www.myoctopus.io)  
