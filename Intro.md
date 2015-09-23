@@ -15,7 +15,7 @@ ___
 
 I'll get to the origin of it later on, for now I'll try to answer the question "what is it"?  
  
-Well - some might say it's a light switch, other would say it's an application platform, and I'm sure there will be some that would call it a computing grid, private cloud, home AI, but we prefer to call it a responsible, connected intelligent home system.  
+Well - some might say it's a light switch, other would say it's an application platform, and I'm sure there will be some that would call it a computing grid, private cloud, home AI, but we prefer to call it a responsive, connected intelligent home system.  
   
 Technically speaking, it is a wall mounted device packed with a multitude of sensors, multiple CPU cores, switches, multi protocol device connectivity, 3D interface touchpad and some other features still in development.  But fear not, there are no secrets here and all technical specs will be revealed as we progress with the development.
 
