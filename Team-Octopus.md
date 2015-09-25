@@ -31,18 +31,18 @@ with the digital world of the web.  As his alter ego he designs data warehouses 
 
 ###wrobell [@wrobell](https://github.com/wrobell)
 
-- In charge of creating the OS for MyOctopus based on Yocto Linux.
+- Architect of MyOctopus-OS (based on Yocto Linux).
   
-###[Em](https://ie.linkedin.com/in/dowlingemma) 
+###[Em](https://ie.linkedin.com/in/dowlingemma) [@EmmDo](https://github.com/EmmDo)
+
+- Copywriting, WebPresence, [Twitter](https://twitter.com/MyOctopus_io) - turning it these ideas and hard work into words, and telling the world about MyOctopus.
 
 ***  
   
 
-###Current project status:  
+###[CURRENT PROJECT STATUS](https://github.com/MyOctopus/myoctopus/wiki/PROJECT-STATUS:) 
 
-We’re working through it. We’ve created the first operational high amperage switch and bundled it with some 
-sensors.  We’re now testing and rotating various sensors, converting signals and trying to get most of what’s 
-possible from Edison.  In the meantime. the first cut of an UI work and back-end design is ongoing. Petr is implimenting the Cordova system for sensors and Bluetooth; Sylwi is finalizing sensor boards and working on the 3D touchpad mainboard and Peterp is crafting the dashboard for the desktop GUI.  
+ 
   
 
 ---  
