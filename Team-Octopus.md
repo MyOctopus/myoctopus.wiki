@@ -28,6 +28,10 @@ with the digital world of the web.  As his alter ego he designs data warehouses 
 ###Mihai [@mihaipaun](https://github.com/mihaipaun)  
   
 ###PeterP [@ppsoftv](https://github.com/ppsoftv) 
+
+###wrobell [@wrobell](https://github.com/wrobell)
+
+- In charge of creating the OS for MyOctopus based on Yocto Linux.
   
 ###[Em](https://ie.linkedin.com/in/dowlingemma) 
 
