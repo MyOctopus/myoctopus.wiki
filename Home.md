@@ -23,8 +23,3 @@ that will be your friend, learn and evolve with you.
   
   
 ######[Team Octopus](https://github.com/wawrow/myoctopus/wiki/Team-Octopus)
-
-
-
-
-
