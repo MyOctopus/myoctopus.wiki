@@ -1,3 +1,14 @@
+####**30th Nov 2015**  
+  
+- We will launch our maker parts-shop early next year, (when MyOctopus rev.1 will be complete) selling sensors, level shifters and other parts to the maker community. These parts are not restricted to the MyOctopus smart home device, but can be used in many projects. Mid 2016, MyOctopus rev. 2 will be ready, which is when we will launch our crowdfunding campaign. The AppStore and embedded IDE will be available soon after this. By the end of next year, we will have our first complete MyOctopus smart home device ready for the market. During this time, we will continue to build our online communities.
+
+
+
+
+####**20th Nov 2015**
+Sensors are soldered and ready: Have a [look](https://www.hackster.io/groups/7665/products)
+
+
 ####**25th Sept 2015**  
   
 _MyOctopus-OS news:_  
@@ -10,12 +21,6 @@ SOME FACTS:
 1. We take 95MB of flash, the official Edison image takes over 450MB
 
 2. Above saving is equivalent of 11 years of temperature data (stored in Celsius)
-
-
-
-
- 
-
 
 
 ####**21st Sept 2015**
