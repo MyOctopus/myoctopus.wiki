@@ -13,11 +13,18 @@ ___
 
 ######  *Do you like your house? Does your house like you?*
   
+We are creating an open-source intelligent home  
+  A creative smart-home multi-tool  
 
-Can it feel? Can it express emotions?  
 
-*MyOctopus* will change your house into a smart living being  
-that will be your friend, learn and evolve with you.  
+
+* **On-board edge-computing AI** 
+
+
+
+
+
+
 
 #####[Current Project Status](https://github.com/wawrow/myoctopus/wiki/PROJECT-STATUS:)  
   
