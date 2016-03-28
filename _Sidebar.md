@@ -13,20 +13,21 @@
 -   [Team Octopus](https://github.com/wawrow/myoctopus/wiki/Team-Octopus)  
 -   [Current Project Status](https://github.com/wawrow/myoctopus/wiki/PROJECT-STATUS:)  
   
+--  
   
-
+######HARDWARE COMPONENTS  
+   
 ---  
-######GETTING STARTED
--   Installation
--   Mobile App
--   Configuring your Octopus
--   Sensors  
+-  [Hardware Components Overview](https://github.com/MyOctopus/sensors-samples/wiki/Home/)  
+-   [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
+
 
 ---  
 ######DEVELOPMENT  
 ---  
 -   [Developer / Technical Notes](https://github.com/wawrow/myoctopus/wiki/Developer-----Technical-Notes)  
 -   [Hardware](https://github.com/wawrow/myoctopus/wiki/Hardware)  
+
 
 
 
