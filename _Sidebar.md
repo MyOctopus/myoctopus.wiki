@@ -16,9 +16,24 @@
 ---  
 ######HARDWARE COMPONENTS  
 ---  
--  [Hardware Components Overview](https://github.com/MyOctopus/sensors-samples/wiki/Home/)  
--   [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
+  [Hardware Components Overview](https://github.com/MyOctopus/sensors-samples/wiki/Home/)  
+  
+--
+######SENSORS
 
+  
+* [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
+* [Ambient Light Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Ambient-Light-Sensor-Breakout-Board)  
+* [IR Light Sensor](https://github.com/MyOctopus/sensors-samples/wiki/IR-Light-Sensor)
+* [Pressure Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Pressure-Sensor)
+* [3D Touchpad / Gesture Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Pressure-Sensor)
+* [Gyroscope / Accelerometer](https://github.com/MyOctopus/sensors-samples/wiki/Gyroscope---Accelerometer)  
+  
+--
+######COMPONENTS
+
+  
+* [Voltage Level Shifter](https://github.com/MyOctopus/sensors-samples/wiki/Voltage-Level-Translator)
 
 ---  
 ######DEVELOPMENT  
